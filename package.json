@@ -1,0 +1,7 @@
+{
+  "name": "witchup-assistant",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24.12"},
+  "scripts": {"test": "node --test *.test.ts"}
+}

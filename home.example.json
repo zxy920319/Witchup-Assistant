@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "projectId": "",
+  "historyProviderPath": "C:/Adapters/history.py",
+  "cpuSensor": "sensor.example_cpu_percent",
+  "cpuLabel": "Example CPU",
+  "hosts": [
+    {"name": "Example", "prefix": "sensor.example_"}
+  ]
+}
